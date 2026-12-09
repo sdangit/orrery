@@ -48,7 +48,7 @@ jobs:
           git switch --create upstream-sync-macos origin/macos
           if ! git merge --no-edit upstream-sync-main; then
             git merge --abort
-            echo '::error::Upstream conflicts with macos. Merge origin/main into a sub-branch of macos and open a PR targeting macos.'
+            echo '::error::Upstream conflicts with macos. Merge origin/main into an up-to-date local macos branch, resolve and test the merge, then push macos to origin.'
             exit 1
           fi
           git push origin HEAD:macos

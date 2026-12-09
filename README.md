@@ -1,6 +1,6 @@
 # ORRERY
 
-> **About this fork:** This fork of [TerjeRu/orrery](https://github.com/TerjeRu/orrery) adapts ORRERY for macOS, with Elite Dangerous running through CrossOver. `macos` is the default integration branch; `main` mirrors upstream, and upstream updates are regularly merged into `macos`. Development happens on sub-branches with PRs targeting `macos`.
+> **About this fork:** This fork of [TerjeRu/orrery](https://github.com/TerjeRu/orrery) adapts ORRERY for macOS, with Elite Dangerous running through CrossOver. `macos` is the default integration branch; `main` mirrors upstream, and upstream updates are regularly merged into `macos`. Feature branches are merged locally into `macos` and pushed directly to the fork.
 >
 > **Agentic workflow disclosure:** Changes made in this fork use a purely agentic workflow: AI coding agents implement, test, document, and manage changes under human direction. This disclosure applies to this fork's changes, not the upstream project's development process.
 
